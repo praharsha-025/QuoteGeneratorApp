@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Quote Generator</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+
+            <h1>✨ Quote Generator</h1>
+
+            <p>
+                Generate inspiring quotes and keep a history of them.
+            </p>
+
+        </div>
+
+        <div class="quote-card">
+
+            {% if quote %}
+
+            <h2>"{{ quote }}"</h2>
+
+            <h3>— {{ author }}</h3>
+
+            {% else %}
+
+            <h2>
+                Click the button below to generate a random quote.
+            </h2>
+
+            {% endif %}
+
+        </div>
+
+        <div class="buttons">
+
+            <form action="{{ url_for('generate') }}"
+                  method="POST">
+
+                <button class="generate-btn"
+                        type="submit">
+
+                    Generate Quote
+
+                </button>
+
+            </form>
+
+            <form action="{{ url_for('clear') }}"
+                  method="POST">
+
+                <button class="clear-btn"
+                        type="submit">
+
+                    Clear History
+
+                </button>
+
+            </form>
+
+        </div>
+
+        <div class="history">
+
+            <h2>📜 Quote History</h2>
+
+            {% if history %}
+
+            {% for item in history %}
+
+            <div class="history-card">
+
+                <p class="history-quote">
+
+                    "{{ item.quote }}"
+
+                </p>
+
+                <p class="history-author">
+
+                    — {{ item.author }}
+
+                </p>
+
+            </div>
+
+            {% endfor %}
+
+            {% else %}
+
+            <p class="empty">
+
+                No quotes generated yet.
+
+            </p>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

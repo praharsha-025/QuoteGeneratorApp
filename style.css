@@ -1,0 +1,327 @@
+/* =========================================
+   GOOGLE FONT
+========================================= */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =========================================
+   RESET
+========================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* =========================================
+   BODY
+========================================= */
+
+body{
+
+    min-height:100vh;
+
+    background:linear-gradient(135deg,#6a11cb,#2575fc);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.container{
+
+    width:100%;
+
+    max-width:900px;
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+.header h1{
+
+    font-size:40px;
+
+    color:#333;
+
+    margin-bottom:10px;
+
+}
+
+.header p{
+
+    color:#666;
+
+    font-size:16px;
+
+}
+
+/* =========================================
+   QUOTE CARD
+========================================= */
+
+.quote-card{
+
+    background:#f8f9ff;
+
+    border-left:8px solid #6a11cb;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+.quote-card h2{
+
+    font-size:24px;
+
+    color:#333;
+
+    line-height:1.7;
+
+    font-weight:600;
+
+}
+
+.quote-card h3{
+
+    margin-top:20px;
+
+    text-align:right;
+
+    color:#6a11cb;
+
+    font-size:20px;
+
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:40px;
+
+}
+
+button{
+
+    padding:14px 30px;
+
+    border:none;
+
+    border-radius:40px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.generate-btn{
+
+    background:#6a11cb;
+
+}
+
+.generate-btn:hover{
+
+    background:#4d0ea6;
+
+    transform:translateY(-3px);
+
+}
+
+.clear-btn{
+
+    background:#ff4d4d;
+
+}
+
+.clear-btn:hover{
+
+    background:#d63031;
+
+    transform:translateY(-3px);
+
+}
+
+/* =========================================
+   HISTORY
+========================================= */
+
+.history h2{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    color:#333;
+
+}
+
+.history-card{
+
+    background:#fafafa;
+
+    border-left:6px solid #2575fc;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    margin-bottom:18px;
+
+    transition:.3s;
+
+}
+
+.history-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.12);
+
+}
+
+.history-quote{
+
+    font-size:18px;
+
+    color:#444;
+
+    line-height:1.6;
+
+}
+
+.history-author{
+
+    text-align:right;
+
+    margin-top:10px;
+
+    color:#2575fc;
+
+    font-weight:600;
+
+}
+
+.empty{
+
+    text-align:center;
+
+    color:#777;
+
+    font-size:17px;
+
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar{
+
+    width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#6a11cb;
+
+    border-radius:20px;
+
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media(max-width:768px){
+
+.container{
+
+padding:25px;
+
+}
+
+.header h1{
+
+font-size:32px;
+
+}
+
+.quote-card h2{
+
+font-size:20px;
+
+}
+
+.quote-card h3{
+
+font-size:18px;
+
+}
+
+button{
+
+width:100%;
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+}
+
+}
